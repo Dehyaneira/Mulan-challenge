@@ -1,0 +1,122 @@
+body {
+  background: linear-gradient(
+    44.8deg,
+    rgba(255, 136, 102, 0.67) -53.1%,
+    rgba(255, 221, 136, 0.28) 49%
+  );
+}
+h1 {
+  color: #4a2c2a;
+  text-align: center;
+  font-family: "Georgia", serif;
+    margin-top: 100px;
+}
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #d17c5a;
+  display: flex;
+  justify-content: center;
+  padding: 12px 0;
+  z-index: 100;
+  backdrop-filter: blur(5px); 
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+ 
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 20px;
+  font-size: 18px;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s;
+}
+
+.navbar a::after {
+  content: '';
+  display: block;
+  height: 2px;
+  width: 0;
+  background: #FFD700;
+  transition: width 0.3s;
+}
+
+.navbar a:hover {
+  color: #FFD700;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+}
+p {
+  color: #382824;
+  font-size: 18px;
+  line-height: 1.6;
+  font-family: "Arial", sans-serif;
+  margin: 0 20px;
+}
+button {
+  background-color: #d17c5a;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+button:hover {
+  background-color: #b65a3c;
+}
+.gallery-section {
+  border-radius: 40px;
+  text-align: center;
+  padding: 20px 20px 20px 20px;
+  background: linear-gradient(
+    44.8deg,
+    rgba(255, 136, 102, 0.67) -53.1%,
+    rgba(255, 221, 136, 0.28) 49%
+  );
+  border: 5px solid rgba(255, 255, 255, 0.6);
+
+.gallery-container {
+  position: relative;
+  width: 80%;
+  max-width: 600px;
+  height: 350px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.gallery-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.gallery-container img.active {
+  opacity: 1;
+}
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 10px;
+}
+a {
+  color: #d17c5a;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
