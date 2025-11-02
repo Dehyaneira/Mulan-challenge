@@ -4,18 +4,20 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="src/style.css" />
+    <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.6.7/dist/axios.min.js"></script>
     <title>Mulan</title>
   </head>
   <body>
     <header>
-      <h1>Be Brave Like Mulan</h1>
+      <h1>Be Brave Like Mulan 🐉</h1>
       <nav class="navbar">
-    <a href="#hero">Home</a>
-    <a href="#about">About</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#quote">Quotes</a>
-    <a href="#join">Join</a>
-  </nav>
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#quote">Quotes</a>
+        <a href="#join">Join</a>
+      </nav>
     </header>
 
     <section id="hero">
@@ -28,6 +30,7 @@
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         referrerpolicy="strict-origin-when-cross-origin"
         allowfullscreen
+        class="video"
       ></iframe>
       <div class="overlay">
         <h2>
@@ -41,6 +44,7 @@
             scrolling="no"
             frameborder="no"
             allow="autoplay"
+            class="soundcloud-bar"
             src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/100776471&color=%23ff5500&auto_play=false&hide_related=true&show_comments=false&show_user=false&show_reposts=false&show_teaser=false&visual=true"
           >
           </iframe>
@@ -50,26 +54,23 @@
 
     <section id="about">
       <h2>Who is Mulan?</h2>
-      <p>
-        Mulan is a legendary Chinese heroine known for her bravery,
-        intelligence, and determination. In a time when women were expected to
-        stay at home, she disguised herself as a man to take her father’s place
-        in the army. Through courage and clever thinking, she saved her country
-        from invaders and brought honor to her family.
-      </p>
-      
-      <p>
-        Mulan is more than a warrior; she is a symbol of strength, loyalty, and
-        self-discovery. She teaches us that true courage comes from standing up
-        for what is right, even when it is difficult. Her story inspires
-        generations to be brave, believe in themselves, and follow their own
-        path.
-      </p>
-      <p>
-        Whether it is her clever strategies on the battlefield or her compassion
-        for others, Mulan shows that heroism is not about power alone—it’s about
-        heart, intelligence, and resilience.
-      </p>
+      <div class="paragraph-container">
+        <div class="paragraph">
+          Mulan is a legendary Chinese heroine known for her bravery,
+          intelligence, and determination. In a time when women were expected to
+          stay at home, she disguised herself as a man to take her father’s
+          place in the army. Through courage and clever thinking, she saved her
+          country from invaders and brought honor to her family.
+        </div>
+
+        <div class="paragraph">
+          Mulan is more than a warrior; she is a symbol of strength, loyalty,
+          and self-discovery. She teaches us that true courage comes from
+          standing up for what is right, even when it is difficult. Her story
+          inspires generations to be brave, believe in themselves, and follow
+          their own path.
+        </div>
+      </div>
     </section>
 
     <section id="gallery" class="gallery-section">
@@ -101,14 +102,29 @@
     <section id="quote">
       <h2>Inspirational Quotes</h2>
       <div id="quoteBox">Click to reveal a quote!</div>
-      <button id="quoteBtn">Get Quote</button>
+    
+      <main>
+        <form id="instructions">
+          <input
+            type="text"
+            placeholder="Enter a word..."
+            autofocus
+            required
+            autocomplete="off"
+            class="instructions"
+            id="user-instructions"
+          />
+          <button type="submit" class="submit-button"> Reveal </button>
+        </form>
+        <div class="poem hidden" id="poem"></div>
+      </main>
     </section>
 
     <section id="join">
       <h2>Join the Warrior Spirit</h2>
       <form>
-        <input type="email" placeholder="Enter your email" />
-        <button type="submit">Join</button>
+        <input type="email" placeholder="Enter your email" class="instructions"/>
+        <button type="submit" onclick="join()">Join</button>
       </form>
     </section>
 

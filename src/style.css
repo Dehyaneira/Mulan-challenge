@@ -4,12 +4,33 @@ body {
     rgba(255, 136, 102, 0.67) -53.1%,
     rgba(255, 221, 136, 0.28) 49%
   );
+  margin: 0;
+  text-align: center;
+  
+}
+
+section{
+  margin: 80px 80px;
+  padding: 20px;
+  background: linear-gradient(
+    44.8deg,
+    rgba(255, 136, 102, 0.67) -53.1%,
+    rgba(255, 221, 136, 0.28) 49%
+  );
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.45);
 }
 h1 {
   color: #4a2c2a;
   text-align: center;
   font-family: "Georgia", serif;
     margin-top: 100px;
+}
+h2{
+  color: #4a2c2a;
+  font-family: "Georgia", serif;
+  margin-bottom: 10px;
+  text-align: center;
 }
 .navbar {
   position: fixed;
@@ -40,24 +61,61 @@ h1 {
   display: block;
   height: 2px;
   width: 0;
-  background: #FFD700;
+  background: #000000;
   transition: width 0.3s;
 }
 
 .navbar a:hover {
-  color: #FFD700;
+  color: #000000;
 }
 
 .navbar a:hover::after {
   width: 100%;
 }
-p {
+
+.video{
+  border-radius: 15px;
+}
+.soundcloud-player {
+  background-color: #b65a3c;
+  width: 420px;
+  margin: 20px auto;
+  display: block;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  border-radius: 15px;
+}
+.soundcloud-bar {
+  border-radius: 15px;
+}
+
+.paragraph-container {
+  display: flex;
+  gap: 30px;
+  justify-content: space-between;
+}
+
+.paragraph {
+  border: #b65a3c 2px solid;
   color: #382824;
   font-size: 18px;
   line-height: 1.6;
   font-family: "Arial", sans-serif;
-  margin: 0 20px;
+  padding: 25px;
+  border-radius: 10px;
+  background-color: rgba(249, 243, 240, 0.8);
+  box-shadow: 0 4px 8px rgba(182, 90, 60, 0.2);
+  flex: 1;
+  text-align: justify; 
+  text-justify: inter-word; 
 }
+
+#about h2 {
+  text-align: center;
+  color: #b65a3c;
+  margin-bottom: 30px;
+  font-family: "Arial", sans-serif;
+}
+
 button {
   background-color: #d17c5a;
   color: white;
@@ -79,7 +137,7 @@ button:hover {
     rgba(255, 136, 102, 0.67) -53.1%,
     rgba(255, 221, 136, 0.28) 49%
   );
-  border: 5px solid rgba(255, 255, 255, 0.6);
+}
 
 .gallery-container {
   position: relative;
@@ -120,3 +178,15 @@ a {
 a:hover {
   text-decoration: underline;
 }
+
+.instructions{
+  text-align: left;
+  max-width: 600px;
+  margin: 20px 15px auto;
+  padding: 10px 20px;
+  background-color: rgba(209, 124, 90, 0.1);
+  border: 2px solid #d17c5a;
+  border-radius: 8px;
+  font-family: "Arial", sans-serif;
+  color: #4a2c2a;
+  line-height: 1.5;}
